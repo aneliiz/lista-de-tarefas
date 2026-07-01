@@ -1,0 +1,139 @@
+/* Reseta margens e padding de todos os elementos para evitar comportamentos diferentes entre navegadores */
+* {
+  margin: 0; /* remove a margem padrão */
+  padding: 0; /* remove o padding padrão */
+  box-sizing: border-box; /* faz com que largura e altura incluam borda e padding */
+}
+
+body {
+  font-family: sans-serif; /* fonte simples e limpa */
+  background-color: #801366; /* cor de fundo rosada do layout */
+  min-height: 100vh; /* garante altura mínima em toda a tela */
+}
+
+.app-container {
+  background-color: #ffffff; /* fundo branco do cartão principal */
+  width: 100%; /* ocupa toda a largura disponível */
+  max-width: 450px; /* limite máximo de largura para não esticar demais */
+  min-height: 100vh; /* altura mínima igual à altura da tela */
+  margin: 0 auto; /* centraliza horizontalmente */
+  padding: 40px 24px; /* espaço interno ao redor do conteúdo */
+  border-radius: 24px; /* bordas arredondadas do cartão */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* sombra suave atrás do cartão */
+  position: relative; /* permite posicionar o botão flutuante dentro dele */
+}
+
+h1 {
+  font-size: 28px; /* tamanho maior para o título principal */
+  color: #000000; /* cor do texto em preto */
+  margin-bottom: 24px; /* distância abaixo do título */
+}
+
+h2 {
+  font-size: 18px; /* tamanho menor que o título principal */
+  color: #000000; /* cor do texto em preto */
+  margin-bottom: 16px; /* distância abaixo do subtítulo */
+}
+
+.dia-grupo {
+  margin-bottom: 24px; /* distância entre cada grupo de dia */
+}
+
+time {
+  display: block; /* faz a data ocupar linha própria */
+  font-size: 14px; /* texto menor para a data */
+  color: #9723A2; /* cor rosa forte para destacar a data */
+  font-weight: 600; /* deixa o texto mais grosso */
+  margin-bottom: 12px; /* distância abaixo da data */
+}
+
+.lista-tarefas {
+  list-style: none; /* remove os marcadores padrão da lista */
+  padding-left: 0; /* remove o recuo padrão da lista */
+}
+
+.card-tarefa {
+  background-color: #ffffff; /* fundo branco do cartão de tarefa */
+  border: 1px solid #f9f0f3; /* borda clara ao redor do cartão */
+  border-radius: 16px; /* bordas arredondadas do cartão */
+  padding: 16px; /* espaço interno do cartão */
+  margin-bottom: 12px; /* espaço entre os cartões */
+  box-shadow: 0 4px 12px rgba(226, 67, 124, 0.04); /* sombra suave no cartão */
+  display: flex; /* organiza o conteúdo em linha */
+  justify-content: space-between; /* separa texto e botões */
+  align-items: center; /* alinha verticalmente no centro */
+}
+
+.info-tarefa {
+  display: flex; /* caixa flexível para alinhar texto e prioridade */
+  flex-direction: column; /* empilha o texto em coluna */
+  gap: 8px; /* espaçamento entre o título e a prioridade */
+}
+
+.info-tarefa p {
+  font-size: 16px; /* tamanho do texto da tarefa */
+  color: #1a1a1a; /* cor escura para facilitar leitura */
+  font-weight: 500; /* peso médio para o texto da tarefa */
+}
+
+.prioridade {
+  display: inline-block; /* mantém o tamanho apenas no conteúdo */
+  font-size: 11px; /* tamanho pequeno para a etiqueta */
+  font-weight: bold; /* texto em negrito */
+  padding: 4px 12px; /* espaço interno da etiqueta */
+  border-radius: 6px; /* bordas arredondadas da etiqueta */
+  width: max-content; /* faz a etiqueta ter apenas o tamanho necessário */
+}
+
+.prioridade.alta {
+  background-color: #C7A3EA; /* fundo claro para prioridade alta */
+  color: #571032; /* texto rosa forte */
+}
+
+.prioridade.media {
+  background-color: #E5A5E6; /* fundo violeta claro para prioridade média */
+  color: #571032; /* texto roxo escuro */
+}
+
+.prioridade.baixa {
+  background-color: #FCEEF5; /* fundo violeta claro para prioridade média */
+  color: #571032; /* texto roxo escuro */
+}
+
+.acoes-tarefa {
+  display: flex; /* coloca os botões lado a lado */
+  gap: 12px; /* espaço entre cada botão */
+}
+
+.btn-acao {
+  background: none; /* sem fundo para o botão */
+  border: none; /* sem borda padrão */
+  cursor: pointer; /* cursor de mão ao passar por cima */
+  font-size: 18px; /* tamanho dos ícones/texto do botão */
+  opacity: 0.6; /* botão mais transparente inicialmente */
+  transition: opacity 0.2s ease, transform 0.2s ease; /* transição suave para hover */
+}
+
+.btn-acao:hover {
+  opacity: 1; /* deixa o botão totalmente visível ao passar o mouse */
+  transform: translateY(-1px); /* pequena elevação na transição */
+}
+
+.btn-flutuante {
+  position: absolute; /* posição fixa dentro do contêiner */
+  bottom: 32px; /* distância do botão ao rodapé do contêiner */
+  right: 24px; /* distância do botão à borda direita */
+  background-color: #9723A2; /* cor de fundo viva */
+  color: #ffffff; /* texto branco dentro do botão */
+  border: none; /* sem borda */
+  width: 56px; /* largura do botão */
+  height: 56px; /* altura do botão */
+  border-radius: 50%; /* botão redondo */
+  font-size: 28px; /* tamanho do sinal de + */
+  cursor: pointer; /* cursor de mão */
+  box-shadow: 0 4px 10px rgba(226, 67, 124, 0.3); /* sombra para destacar o botão */
+}
+
+.btn-flutuante:hover {
+  transform: translateY(-2px); /* pequena elevação no hover */
+}
