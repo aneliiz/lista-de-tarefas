@@ -1,79 +1,97 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8"> <!-- Define o conjunto de caracteres usado na página -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Faz a página funcionar bem em telas pequenas -->
-  <title>To Do List</title> <!-- Texto que aparece na aba do navegador -->
-  <link rel="stylesheet" href="style.css"> <!-- Conecta o arquivo CSS ao HTML -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <main class="app-container"> <!-- Contêiner principal branco no centro da página -->
+  <main class="app-container">
 
-    <h1>Lista de tarefas</h1> <!-- Título principal maior -->
-    <h2>Esta semana</h2> <!-- Subtítulo menor abaixo do título -->
+    <h1>Lista de tarefas</h1>
+    <h2>Esta semana</h2>
 
-    <section class="dia-grupo"> <!-- Bloco de tarefas agrupado por dia -->
-      <time datetime="01-07-2026">Quarta-feira, 01 de Julho</time> <!-- Data formatada para leitores e estilo -->
+    <section class="dia-grupo">
+      <time datetime="01-07-2026">Quarta-feira, 01 de Julho</time>
 
-      <ul class="lista-tarefas"> <!-- Lista de tarefas sem marcadores padrão -->
+      <ul class="lista-tarefas">
 
-        <li class="card-tarefa"> <!-- Cartão de tarefa individual -->
-          <div class="info-tarefa"> <!-- Texto e prioridade da tarefa -->
-            <p>Estudar</p> <!-- Descrição da tarefa -->
-            <span class="prioridade alta">Alta</span> <!-- Etiqueta de prioridade alta -->
+        <li class="card-tarefa">
+          <div class="info-tarefa">
+            <p>Estudar</p>
+            <span class="prioridade alta">Alta</span>
           </div>
-          <div class="acoes-tarefa"> <!-- Botões de ação da tarefa -->
-            <button class="btn-acao" aria-label="Editar tarefa">✏️</button> <!-- Botão de editar -->
-            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button> <!-- Botão de apagar -->
-          </div>
-        </li>
-
-        <li class="card-tarefa"> <!-- Segundo cartão de tarefa para o mesmo dia -->
-          <div class="info-tarefa"> <!-- Informação da tarefa -->
-            <p>Ir a academia</p> <!-- Descrição da tarefa -->
-            <span class="prioridade media">Medium</span> <!-- Etiqueta de prioridade média -->
-          </div>
-          <div class="acoes-tarefa"> <!-- Ações disponíveis para a tarefa -->
-            <button class="btn-acao" aria-label="Editar tarefa">✏️</button> <!-- Botão de editar -->
-            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button> <!-- Botão de apagar -->
+          <div class="acoes-tarefa">
+            <button class="btn-acao" aria-label="Editar tarefa">✏️</button>
+            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button>
           </div>
         </li>
 
-      </ul>
-    </section>
-
-    <section class="dia-grupo"> <!-- Segundo grupo de tarefas para outro dia -->
-      <time datetime="30-06-2026">Terça-feira, 30 de Junho</time> <!-- Segunda data mostrada -->
-
-      <ul class="lista-tarefas"> <!-- Lista de tarefas para este dia -->
-
-        <li class="card-tarefa"> <!-- Cartão de tarefa lista -->
-          <div class="info-tarefa"> <!-- Informação da tarefa -->
-            <p>Fazer trabalho da escola</p> <!-- Texto da tarefa -->
-            <span class="prioridade alta">Alta</span> <!-- Prioridade alta -->
+        <li class="card-tarefa">
+          <div class="info-tarefa">
+            <p>Ir a academia</p>
+            <span class="prioridade media">Medium</span>
           </div>
-          <div class="acoes-tarefa"> <!-- Botões da tarefa -->
-            <button class="btn-acao" aria-label="Editar tarefa">✏️</button> <!-- Botão de editar -->
-            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button> <!-- Botão de apagar -->
-          </div>
-        </li>
-
-        <li class="card-tarefa"> <!-- Último cartão de tarefa do exemplo -->
-          <div class="info-tarefa"> <!-- Informação da tarefa -->
-            <p>Sair para jantar</p> <!-- Texto da tarefa -->
-            <span class="prioridade baixa">Baixo</span> <!-- Prioridade alta -->
-          </div>
-          <div class="acoes-tarefa"> <!-- Botões da tarefa -->
-            <button class="btn-acao" aria-label="Editar tarefa">✏️</button> <!-- Botão de editar -->
-            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button> <!-- Botão de apagar -->
+          <div class="acoes-tarefa">
+            <button class="btn-acao" aria-label="Editar tarefa">✏️</button>
+            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button>
           </div>
         </li>
 
       </ul>
     </section>
 
-    <button class="btn-flutuante" aria-label="Adicionar nova tarefa">+</button> <!-- Botão flutuante de adicionar nova tarefa -->
+    <section class="dia-grupo">
+      <time datetime="30-06-2026">Terça-feira, 30 de Junho</time>
+
+      <ul class="lista-tarefas">
+
+        <li class="card-tarefa">
+          <div class="info-tarefa">
+            <p>Fazer trabalho da escola</p>
+            <span class="prioridade alta">Alta</span>
+          </div>
+          <div class="acoes-tarefa">
+            <button class="btn-acao" aria-label="Editar tarefa">✏️</button>
+            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button>
+          </div>
+        </li>
+
+        <li class="card-tarefa">
+          <div class="info-tarefa">
+            <p>Sair para jantar</p>
+            <span class="prioridade baixa">Baixo</span>
+          </div>
+          <div class="acoes-tarefa">
+            <button class="btn-acao" aria-label="Editar tarefa">✏️</button>
+            <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <button class="btn-flutuante" aria-label="Adicionar nova tarefa">+</button>
+    <div class="modal" id="modal-tarefa">
+      <div class="modal-content">
+        <h3>Nova tarefa</h3>
+        <form id="form-tarefa">
+          <input type="text" id="titulo-tarefa" placeholder="Digite a tarefa" required>
+          <select id="prioridade-tarefa">
+            <option value="alta">Alta</option>
+            <option value="media">Média</option>
+            <option value="baixo">Baixa</option>
+          </select>
+
+          <div class="modal-actions">
+            <button type="button" id="cancelar-tarefa">Cancelar</button>
+            <button type="submit">Adicionar</button>
+          </div>
+        </form>
+      </div>
+    </div>
 
   </main>
 <script src="script.js"></script>
