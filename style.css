@@ -6,44 +6,47 @@
 
 body {
   font-family: sans-serif;
-  background-color: #801366;
+  background-color: #702b82;
   min-height: 100vh;
+  padding: 28px 16px;
+  display: flex;
+  justify-content: center;
 }
 
 .app-container {
   background-color: #ffffff;
   width: 100%;
-  max-width: 450px;
-  min-height: 100vh;
-  margin: 0 auto;
-  padding: 40px 24px;
-  border-radius: 24px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 320px;
+  min-height: calc(100vh - 56px);
+  margin: auto;
+  padding: 52px 18px 96px;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
   position: relative;
 }
 
 h1 {
-  font-size: 28px;
-  color: #000000;
-  margin-bottom: 24px;
+  font-size: 22px;
+  color: #17151a;
+  margin-bottom: 30px;
 }
 
 h2 {
-  font-size: 18px;
-  color: #000000;
-  margin-bottom: 16px;
+  font-size: 14px;
+  color: #17151a;
+  margin-bottom: 20px;
 }
 
 .dia-grupo {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 time {
   display: block;
-  font-size: 14px;
-  color: #9723A2;
-  font-weight: 600;
-  margin-bottom: 12px;
+  font-size: 13px;
+  color: #a622aa;
+  font-weight: 500;
+  margin-bottom: 8px;
 }
 
 .lista-tarefas {
@@ -53,11 +56,11 @@ time {
 
 .card-tarefa {
   background-color: #ffffff;
-  border: 1px solid #f9f0f3;
-  border-radius: 16px;
-  padding: 16px;
-  margin-bottom: 12px;
-  box-shadow: 0 4px 12px rgba(226, 67, 124, 0.04);
+  border: 1px solid #f1edf3;
+  border-radius: 12px;
+  padding: 11px 16px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 9px rgba(0, 0, 0, 0.08);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -66,51 +69,64 @@ time {
 .info-tarefa {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .info-tarefa p {
-  font-size: 16px;
-  color: #1a1a1a;
-  font-weight: 500;
+  font-size: 14px;
+  color: #26222a;
+  font-weight: 400;
 }
 
 .prioridade {
   display: inline-block;
-  font-size: 11px;
-  font-weight: bold;
-  padding: 4px 12px;
-  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 3px 6px;
+  border-radius: 3px;
   width: max-content;
 }
 
 .prioridade.alta {
-  background-color: #C7A3EA;
-  color: #571032;
+  background-color: #c99ce8;
+  color: #3e1c4a;
 }
 
 .prioridade.media {
-  background-color: #E5A5E6;
-  color: #571032;
+  background-color: #f0b5e5;
+  color: #461944;
 }
 
 .prioridade.baixa {
-  background-color: #FCEEF5;
-  color: #571032;
+  background-color: #fff8fc;
+  color: #39112c;
+  border: 1px solid #513349;
 }
 
 .acoes-tarefa {
   display: flex;
-  gap: 12px;
+  gap: 4px;
 }
 
 .btn-acao {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 4px;
   background: none;
   border: none;
   cursor: pointer;
-  font-size: 18px;
-  opacity: 0.6;
+  opacity: 0.8;
   transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-acao img {
+  display: block;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  filter: invert(46%) sepia(65%) saturate(602%) hue-rotate(247deg) brightness(94%) contrast(91%);
 }
 
 .btn-acao:hover {
@@ -120,17 +136,17 @@ time {
 
 .btn-flutuante {
   position: absolute;
-  bottom: 32px;
+  bottom: 48px;
   right: 24px;
-  background-color: #9723A2;
+  background-color: #9b1eaa;
   color: #ffffff;
   border: none;
-  width: 56px;
-  height: 56px;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   font-size: 28px;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(226, 67, 124, 0.3);
+  box-shadow: 0 4px 10px rgba(92, 24, 105, 0.25);
 }
 
 .btn-flutuante:hover {
@@ -156,6 +172,7 @@ time {
   padding: 24px;
   border-radius: 16px;
   max-width: 400px;
+  width: calc(100% - 32px);
   box-shadow: 0 8px 24px rgb(0, 0, 0, 0.2);
 }
 
@@ -174,6 +191,13 @@ time {
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 8px;
+  font: inherit;
+}
+
+#form-tarefa input:focus,
+#form-tarefa select:focus {
+  outline: 2px solid #d6a5df;
+  border-color: #9b1eaa;
 }
 
 .modal-actions {
@@ -192,4 +216,20 @@ time {
 
 .modal-actions button[type="button"] {
   background: #eee;
+}
+
+.modal-actions button[type="submit"] {
+  background-color: #9b1eaa;
+  color: #ffffff;
+}
+
+@media (max-width: 360px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .app-container {
+    min-height: calc(100vh - 32px);
+    padding: 40px 16px 88px;
+  }
 }

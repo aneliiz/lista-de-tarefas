@@ -48,8 +48,12 @@ function criarCardTarefa(texto, prioridade) {
       <span class="prioridade ${prioridade}">${obterTextoPrioridade(prioridade)}</span>
     </div>
     <div class="acoes-tarefa">
-      <button class="btn-acao" aria-label="Editar tarefa">✏️</button>
-      <button class="btn-acao" aria-label="Apagar tarefa">🗑️</button>
+     <button class="btn-acao" aria-label="Editar tarefa">
+     <img src="assets/editar.png" alt="">
+     </button>
+     <button class="btn-acao" aria-label="Apagar tarefa">
+     <img src="assets/lixeira.png" alt="">
+     </button>
     </div>
   `;
 
@@ -116,7 +120,7 @@ function preencherModalParaEdicao(card) {
   const texto = card.querySelector(".info-tarefa p").textContent.trim();
   const prioridadeElemento = card.querySelector(".prioridade");
 
-  let prioridade = "baixo";
+  let prioridade = "baixa";
 
   if (prioridadeElemento.classList.contains("alta")) {
     prioridade = "alta";
